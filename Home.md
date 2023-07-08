@@ -1,1 +1,1 @@
-Welcome to the card-games wiki!
+Welcome to the **Card Game Hub** wiki!
